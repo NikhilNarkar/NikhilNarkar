@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Nikhil Narkar 👋</h1>
 
-<h3 align="center">SAP ABAP Developer Intern @ Expound Technivo &nbsp;·&nbsp; Java Full-Stack Developer</h3>
+<h3 align="center">SAP ABAP Developer Intern @ Expound Technivo &nbsp;·&nbsp; Hands-on Experience in Java</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nikhil-narkar/"><img src="https://img.shields.io/badge/LinkedIn-Nikhil%20Narkar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -77,6 +77,6 @@ ABAP programs, CDS-based reports and Fiori apps I've worked on for S/4HANA Cloud
 
 ### 📫 Let's Connect
 
-I'm open to opportunities in **SAP ABAP development** and **Java full-stack development**. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/nikhil-narkar/).
+I'm open to opportunities in **SAP ABAP development** and roles where I can apply my **hands-on Java and Spring Boot experience**. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/nikhil-narkar/).
 
 <p align="center"><i>Thanks for stopping by! ⭐</i></p>
